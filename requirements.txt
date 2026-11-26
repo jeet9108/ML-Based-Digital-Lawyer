@@ -1,0 +1,2 @@
+# Pure Python standard library implementation — no external dependencies required.
+# Python >= 3.10 recommended.
